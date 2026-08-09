@@ -40,6 +40,15 @@ The list is designed as an open target. A faster tensor-network contraction, bet
 - 🧪 Reproducible Qiskit notebooks, educational models, and hardware-validation experiments across my repositories.
 - ✍️ Project explanations and quantum-computing articles on [Edukaizen](https://edukaizen.nl/).
 
+## More Software & ICT
+
+Alongside quantum research, I work on web platforms, developer tools, APIs, and AI-assisted applications.
+
+- 🌐 **[Edukaizen](https://github.com/BramDo/edukaizen)** — custom WordPress themes, plugins, development tooling, and documentation for the Edukaizen platform.
+- 🧰 **[qcapi](https://github.com/BramDo/qcapi)** — a lightweight Python client and CLI for testing IBM Quantum Runtime REST endpoints without loading the full Qiskit SDK.
+- 📊 **[QGraph Scout](https://github.com/BramDo/qgraph-scout)** — a dependency-free public results site with compact, sanitized summaries from a hardware-verification project.
+- 🤖 **[Copilot Agent Mode app exercise](https://github.com/BramDo/skills-build-applications-w-copilot-agent-mode)** — a full-stack application exercise built from natural-language requirements with GitHub Copilot agent mode.
+
 ## Connect
 
 - 🌐 [Edukaizen](https://edukaizen.nl/)
