@@ -2,7 +2,7 @@
 
 📍 Utrecht, the Netherlands | ⚛️ Quantum computing | 🧪 Reproducible research | 📚 Qiskit Advocate
 
-I build and document quantum-computing experiments that test where real quantum hardware can reach a useful answer sooner than a declared classical workflow — with the evidence, limitations, and claim boundaries kept visible.
+I build and document quantum-computing experiments that test where real quantum hardware can reach a useful answer sooner than a declared classical workflow with the evidence, limitations, and claim boundaries kept visible.
 
 ## Start Here
 
