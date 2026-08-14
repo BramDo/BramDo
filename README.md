@@ -48,6 +48,8 @@ Alongside quantum research, I work on web platforms, developer tools, APIs, and 
 - 🧰 **[qcapi](https://github.com/BramDo/qcapi)** — a lightweight Python client and CLI for testing IBM Quantum Runtime REST endpoints without loading the full Qiskit SDK.
 - 📊 **[QGraph Scout](https://github.com/BramDo/qgraph-scout)** — a dependency-free public results site with compact, sanitized summaries from a hardware-verification project.
 - 🤖 **[Copilot Agent Mode app exercise](https://github.com/BramDo/skills-build-applications-w-copilot-agent-mode)** — a full-stack application exercise built from natural-language requirements with GitHub Copilot agent mode.
+- 🟡 **[Quantum Gold 24q](https://github.com/BramDo/relativistic-gold-24q)** — a reproducible 24-qubit electronic-dynamics experiment in elemental gold with classical validation and archived hardware evidence.
+- 🌌 **[HaPPY Gravity Quantum Advantage](https://github.com/BramDo/happy-gravity-quantum-advantage)** — gravity-inspired dynamic HaPPY-circuit research with explicit classical baselines and strict quantum-advantage claim boundaries.
 
 ## Connect
 
