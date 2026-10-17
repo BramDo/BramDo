@@ -6,16 +6,28 @@ I build and document quantum-computing experiments that test where real quantum 
 
 ## Start Here
 
-- ⚡ **[Pro Student Quantum Advantage List](https://github.com/BramDo/pro-student-quantum-advantage-list)** — the central, open register for my complete student-scale quantum-advantage projects. Every entry records the hardware route, classical baseline, timing definition, uncertainty, and the exact boundary of the claim.
+- ⚡ **[Pro Student Quantum Advantage List](https://github.com/BramDo/pro-student-quantum-advantage-list)** — the central, open evidence register for my student-scale quantum experiments, timing comparisons and diagnostic results. Every entry records the hardware route, classical baseline, timing definition, uncertainty, and the exact boundary of the claim.
 
-### Recent projects in the list
+<!-- advantage-list:start -->
+### Current projects in the evidence register
 
-- 🌊 **[Floquet-Ising 51q](https://github.com/BramDo/FLOQUET-QEM)** — a 51-qubit IBM Fez PEA/ZNE trajectory and a local PEPS comparison for oscillation detection.
-- 🧬 **[PBMC68k QML 60q](https://github.com/BramDo/qlab-ml-adv-all-runners)** — 60-qubit QOS-inspired feature generation on real single-cell gene-expression data, compared with a bounded local MPS route.
-- 🕸️ **[Random Graph Sampling 70q](https://github.com/BramDo/random_graph)** — complete-circuit hardware sampling, stabilizer verification, and local classical scaling studies.
-- 🔁 **[Operator Loschmidt Echo Q80](https://github.com/BramDo/fire-opal-tracker-ole-q80)** — an 80-qubit tracker-compatible scrambling experiment with finite-sample hardware evidence and tensor-network checks.
-- ⚛️ **[SU(2) Hadron Dynamics 120q](https://github.com/BramDo/hadron)** — non-Abelian hadron dynamics on 120 active qubits, with Fire Opal runs and classical validation.
-- 🧲 **[Fermi-Hubbard Dynamics 120q](https://github.com/BramDo/fermi-hubbard-60q-tdvp)** — a 120-qubit, 60-site hardware workflow compared with MPS and observable-specific Majorana calculations.
+8 active project reports, including diagnostic results and execution-metric comparisons with explicit limits.
+
+| Project | Scale | Primary quantum timing | Classification |
+|---|---:|---:|---|
+| [1D Fermi-Hubbard](https://github.com/BramDo/pro-student-quantum-advantage-list/blob/main/entries/fermi-hubbard-120q.json) | 120 qubits / 60 sites | 33.148928 s | Local time-to-answer separation |
+| [SU(2) hadron dynamics](https://github.com/BramDo/pro-student-quantum-advantage-list/blob/main/entries/su2-hadron-120q.json) | 120 qubits / 60 sites | 1.425408 s | Paper-aligned local separation |
+| [Operator Loschmidt Echo Q80](https://github.com/BramDo/pro-student-quantum-advantage-list/blob/main/entries/operator-loschmidt-echo-q80.json) | 80 qubits | 328 s | Local runtime lower bound |
+| [Random Graph Sampling](https://github.com/BramDo/pro-student-quantum-advantage-list/blob/main/entries/random-graph-sampling-70q.json) | 70 qubits | 19 s | Diagnostic only |
+| [Floquet-Ising 51q](https://github.com/BramDo/pro-student-quantum-advantage-list/blob/main/entries/floquet-ising-51q.json) | 51 qubits | 41 s | Partial task-specific time-to-signal advantage of 8.93x; accuracy is not matched |
+| [2D Hubbard Nighthawk](https://github.com/BramDo/pro-student-quantum-advantage-list/blob/main/entries/fermi-hubbard-2d-nighthawk-72q.json) | 72 qubits / 36 sites | 7 s | Local execution-metric ratio; accuracy unvalidated |
+| [Nighthawk RCS](https://github.com/BramDo/pro-student-quantum-advantage-list/blob/main/entries/nighthawk-rcs-61q.json) | 61 qubits | 19 s | Local execution-metric ratio; process fidelity unvalidated |
+| [XXZham](https://github.com/BramDo/pro-student-quantum-advantage-list/blob/main/entries/xxzham-80q.json) | 80 qubits / 80 sites | 76 s | Local execution-metric ratio; convergence unfinished |
+
+Timing scopes differ by project. Each linked record states the clock scope, classical baseline, accuracy limits and source checkpoint.
+
+Register version 1.3.9; evidence through 2026-09-27; synchronized 2026-10-17.
+<!-- advantage-list:end -->
 
 ## What Connects These Projects
 
